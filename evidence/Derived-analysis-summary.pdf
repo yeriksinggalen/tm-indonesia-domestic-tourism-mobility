@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 5 0 R
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 6 0 R
 >>
 endobj
 2 0 obj
@@ -12,12 +12,17 @@ endobj
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 17 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -25,63 +30,63 @@ endobj
   /Type /Page
 >>
 endobj
-5 0 obj
-<<
-/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
->>
-endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2025/03/26/a7dd5a107d0dac1a41a3e414/statistik-wisatawan-nusantara-2024.html)
->> /Border [ 0 0 0 ] /Rect [ 56 457.0773 235.718 472.0773 ] /Subtype /Link /Type /Annot
+/BaseFont /Symbol /Name /F4 /Subtype /Type1 /Type /Font
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2026/04/30/06948320ebe75b7678b09c56/statistik-wisatawan-nusantara-2025.html)
->> /Border [ 0 0 0 ] /Rect [ 56 433.0773 235.718 448.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2025/03/26/a7dd5a107d0dac1a41a3e414/statistik-wisatawan-nusantara-2024.html)
+>> /Border [ 0 0 0 ] /Rect [ 56 496.5148 227.743 510.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2024/05/23/9bbe16f7f850126353cea5d2/domestic-tourism-statistics2023.html)
->> /Border [ 0 0 0 ] /Rect [ 56 409.0773 235.718 424.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2026/04/30/06948320ebe75b7678b09c56/statistik-wisatawan-nusantara-2025.html)
+>> /Border [ 0 0 0 ] /Rect [ 56 474.5148 227.743 488.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2024)
->> /Border [ 0 0 0 ] /Rect [ 56 385.0773 154.6475 400.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/publication/2024/05/23/9bbe16f7f850126353cea5d2/domestic-tourism-statistics2023.html)
+>> /Border [ 0 0 0 ] /Rect [ 56 452.5148 227.743 466.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2025)
->> /Border [ 0 0 0 ] /Rect [ 56 361.0773 154.6475 376.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2024)
+>> /Border [ 0 0 0 ] /Rect [ 56 430.5148 150.127 444.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010-menurut-provinsi--miliar-rupiah---2022.html?year=2024)
->> /Border [ 0 0 0 ] /Rect [ 56 337.0773 150.5525 352.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2025)
+>> /Border [ 0 0 0 ] /Rect [ 56 408.5148 150.127 422.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010-menurut-provinsi--miliar-rupiah---2022.html?year=2025)
->> /Border [ 0 0 0 ] /Rect [ 56 313.0773 150.5525 328.0773 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010-menurut-provinsi--miliar-rupiah---2022.html?year=2024)
+>> /Border [ 0 0 0 ] /Rect [ 56 386.5148 145.221 400.5148 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/Annots [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R ] /Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010-menurut-provinsi--miliar-rupiah---2022.html?year=2025)
+>> /Border [ 0 0 0 ] /Rect [ 56 364.5148 145.221 378.5148 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 17 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -89,67 +94,68 @@ endobj
 >> /Type /Page
 >>
 endobj
-14 0 obj
-<<
-/PageMode /UseNone /Pages 16 0 R /Type /Catalog
->>
-endobj
 15 0 obj
 <<
-/Author (Research project) /CreationDate (D:20261231163122+07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261231163122+07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Derived analysis summary \204 public research companion) /Trapped /False
+/PageMode /UseNone /Pages 17 0 R /Type /Catalog
 >>
 endobj
 16 0 obj
 <<
-/Count 2 /Kids [ 4 0 R 13 0 R ] /Type /Pages
+/Author (Research project) /CreationDate (D:20261231180458+07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261231180458+07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Derived analysis summary \204 public research companion) /Trapped /False
 >>
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1686
+/Count 2 /Kids [ 5 0 R 14 0 R ] /Type /Pages
 >>
-stream
-Gatm<flGh*'Rf^Wg_\9r)4:ZD]m4?>D3?Mc(<uIt0/*]884c,o5puO+*e5Fd3t^j8*K<JN!k?Fa(X!sLL(F$n78<E%9gAQmM$mL*Ldsa!legsip";QBr%Km$.#m4/bOQ&tck3LPnN<L1n2SPF1D(HimI_@(n]?=&BO+!;+MjRkiH8M?DG&BV:<SAa;le4/Jun3@h:5Jo.pZl$s,fq(l5N_eU%Kd:5G\b@aD0VsNk2s-A\0$Gi9ECOm^S`sd?2&bGMIBpN.Q:n&&C'R7ej64n83YT_5C=V9")^)$<-D(UJ4)t7?Z(,<N,ad[>7F#KBS<",\cH(F^%k/C_9XC!rAmrW3aoe(M*i^6==*HlCC@c;fE5">$BI9@FM)224;]Y(Ksl3r9X`P:",lJCX%iV][T7W@9T]>b`kgn\gc0)iMWs-<1E2Sm^<B)ICHWle!M%?4K\Hhai^YVFhoW%n\]lHA$UC@Z-5=r*#S=E[be^#0KV.)-dK#QmGoW.(M4mS^dC%56'4*b7f84`.a'T>bt;+r+SUQs<E7j2P/n>u`<`eaoeeS9aed0UK,g=l!q@ZH-q9.8n@,#!%3o/)N0RCu1'5gVG1EhR.d'Dp>LWa+'GshB.t(^1VFTVGdMDjD3\n,uD2iQtZ?`R,eF("M2nSP6<)]c2:DcluC-%=m_cduF@]"^TZ`Z2K0Y:A\!(s?'`bqhk6![.b[,s/Q_)3WYVgc'@iqO+RqdtP<J::Go>M*1KN<5:1heiboQ0h<c('+rpN5?i&hOcRQ&HWA]SgI<l-Z]@P:ZJ<`3JrXAV;O$mS#:Jc*QlP%-beFEM5P_Z`07V)LQYs#T!!O)ZfT>85#5o'oC0@Ka/@n:.(2h<Rk``SL$&*7ds:ZF/2bCJ9]2C/.i.]$Pa7dMN30rnXPu43K1k:K%/csh<]?B*me.L-QC:FV=E0@W_ujC!23>fI.`p<m(?lf<Cjn$_1fSogSVLsZW?`#&k^4GJV7KSHM#=XJR'Lh%i]fAkb>QN!^\V9MH9DY\;Bm`#@EubnBYHu\R\)4XR$)!Jk-[:Uksi,8mnRuR*DZ@P.p5FXe+!mJQnPJ95"$q5Cqcb^WtmuLk"5u)q#>7gV]G1V35Dr6NQskue8,sI,+1l7WTGT?K$=:LbJgcpGDm'4CM.g=2:U@#M[qnrNES4^T?O%;e2@^*nFTTGd/"g.F/N?SE&B\&j0#?K-G+J@[0eebo)4KUGA?I6cn0?miK?3N(+r\4ZYq8k(#Mf"6(D?s'bl1.M_rF0c(^<Kqj1q](t7[410aYAXD:i._+WHI`pQCMd?pX%l^9lW7O_N)'Y!:Y'Wjq6qKn<u2+^q59$nQR=`b4L1!5[K+@BY'7H,FWA!GrD502(fA0QrFp[3=mI0b#ZV!^68hgJ4!_O+,0iEhjAP6Y5anfMda,`;`Rc7pn@bVCH7SV,X["Y8VI*XL]#X3,8\'+)Nt'RL)1G^Nal'[8@)<.6oF*<Smhak$0GcaYn=LLU_P^qDJbhT9nb$#t[ROdd`7L.bgaKa*Psn[seSC,ks0F7$[6[*c"sp(%,q1tikoZ6q\l&S:Fg9+^"kq)M0p3,7^/DLW@_>M>>kHpH$)IA>L+SG:0V8KlS0m+epN$ut@[1"8P`*>IDF8HH]V!i!PA<,@OHe7u:ENi(R!erna'<+.Mq4hQKS0^DgrVVS/_FS7A^JAEo~>endstream
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1457
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1756
 >>
 stream
-GauHJgMYb8&:O:SbbJBE1b"9m1f"Qc#6p&TZ.(rP.+[IBg6C[HH]bCWIF"u?>)mBtE84QG9Te+u1G`[h9L:Ht8bgSGUA#&,]M9m>e"WLG(_(3L/,cb5]0Ar3Dl+`tO/C<817d>+*^oNT:8T7nqFN`:nGc@84A<k]B<[\D%Uc;knNQVU2VntAcYmB1FRCr-V^gdd,at6&j.pCKFM]K_r'61d[.ob\I)>%qP!ODE,Rt>koU?7V:m9g]&CJg`W&@C^U8#%RIi"AV+7h@Y$r?^<%&7q1%QTLD)@k6Sn7,=o9Ym(GhIMd;G41\r*$GKpQe-knchuHl8%WE[m#cZ,R7"\,&#6OO7QlFke\[QN+lRM(?=t,j=fE`uh&=Lr2R3H`;=-0hMkddH*]$[EFIpZLf<,%<E-+tLE[=>$6CD^Hff13_Df;,"hOUSJCb_o0fh-WLS:#uiBX8I$^GKsWNKnTA]A<c/LS1_b31q#8nl66A=mOLlG,_e*&P6_ZN?=-<[A_TAD[<P_fp/@/+)^5J;V$'SU8&]'r^4Fo?f^]](CiHh5LF<-Q@R7X"UIXGRBDf*8\&elM3LSI<E&=AeCo+gA]-W-3ZN-4g%?E$ZH%F.$h'.;o9GJSBu8W!!U8?2K,30WW:bloLY&1=&i[Ld@#es7NG+>ikWj<>DDS%kB*f>bkKCr<I#sb?@#6:cC9.fY=Fa?aW7-%tjH'l=*FEm&AP5.sgGg(TnHC0aF52be\>doQ]c_/+R/#;pkHh4))\N5;L$3ioWA]DO>BUof__J6kQ%7Cp"\gAJ'u46G2c"O]X=.WDd1Z/Oa8!"MNaA$f"U]c(q$'CnPL'YsI&$,C,R7aWetI=EUHcq\lX?UNUc<+3l`2U4A]#rLdD9*o5Z4",?()oY.p8RT,J'/=b(n`P)';<a=sk6?lc2TP6^El*"3K;`p`fK8C2`33=3L[n*%JUOf7&\;`R[(OYSo(FTTPqVGUXpebNA:c6s"EP6)H6DC?-00@ks]UOIR:Il;^ZXMPPA%FH[J.l5XtP6.hUp<q,V6U)P0]p=:j?%>Kq=;KdXk)XUaUZ1D*h5fnSUY#,Y+Uj^kj6JE^3MCZ[u/hPZWOf:\+aR0AG#)MtuPWQclgCLp=_Rqce=olGZAbC"iRUcBCl856=#458C&(A@Y9a5r;6IBb*^G//+D`#r+SmNc;qq7LB5SI*JUI>I"VE)+%hm%_l8)a*<h\f18'Mb0IB/kNRE!DNeXl18`a/Rc$dddA'rFdVaK/Y0XJL:@rR_1d(HMlp4I,b';jSe`CKKHJ_s+Wt[=&mSg#Ie'RH2_,X6,n(UGT&PJUnN@PQ#SZ6GjJh1%MK+g/[5R6[DNlC:#N0PQ:HEV)Sahn6Xa;G_tr&j<,/`YE_s]sk@'RifYXks^;bU/_>`9Ya$&=mj/E9kg]POTYiNbJN&l-Pm8"cuSfkE4#YZ)B;tXsFTX0+JP`"P`~>endstream
+Gatm<a`?,q&A@rkqViu;8nP;HSX_$laYHLi<Qug+R"R#$8:gq/G5V*`!(h$iAVHt$8YWK'mahtD1aiq5UZ&h$!+*t0q.g>%_0c8?NaeCU"i&A:69BfD1m9?F1t,k:<[8:'ZQ'h-C#Fk4KD@Hns5Jh4G;5+M;TQ.'b4?fI4R=2a_q],_73F/Or&"_J"N81;?+k#(h+F_9$^GV*FfGSB=%:jI)L\AqjW8l)8fDh".hJh]+0;bU=%sp`_j3HXn8Ho*7\6uDe(uJWPkOHgUS9_CMN#IN*j.]0DJD#M81TBCQVctE'<T\7Ht@!rY@K)O)ejg7QM+&A[0$H#T4aMIAqN:t14nEK)QXTIGpb2P9D$Dn7Wf33"7LR]S@#%i`#HLdZq*bn"Cjn>(.L6U(CO4m;8^S<?]^XuKo_ePGH)+S%bCkhc_s_c=Bg>k/(mMlC)m@7qUUI?M8&dL=mB$HWnbG)_F>of4)j2VQ8UeD2Hoo5gM6ub;G;ZD-o/-/PRDZe;Kq[[:0^JP.]5_$B>H<oO&R8]WqFbt"$Smo07_=<4:e-gV3='#hk?9WD-qh/0[bW6P\[%3E<SS;nf_g(^o38f,^(Sq12fT7/JKnalso)D2=r\Qkd2#27Em"UV=N'&0;UUe_\0q@LaA(]KG-X>7^"MEaP@L/Z[gsAD&Upb,;rejLlaTk]bS#^(W&PD_lpPTIPG-OqSB?<<jl&&6uaUJQJe2MS#l3R$Ij2fTi*AqZ)q6i['_DRhZIcJ(AEJh2VKnH@!l*4;+E0h5NNZfGGg]sXSLIdhc9(1j2,7;jd>5j,fYL]#X)]p'&_E(.(?(K%J6%,Ci(n`qWu7shWhkPYUf=TjB4bq0@!MBF+r+ON(/KdZ1S>M?LY9d,u6lO@GK1V)N+Jag&!M@_q+FImd\X.![iWJ'[m7Z#3Y3/0`:#%N:?MPn9S`k@91^/cNoqYc=TXGS;<5*A,_rcoKUJM<I6l@b#=+f#_fJI[?DJ>1J6%p[\7rHs"M9%^s/'RQKD_DYj<Xj"RpLi;8W4SL=CX9fu[?dTK;)?QY@%Cn`=A<mdqR]p0>ZVNEC0UEe7rHC#"/>/?UKLDF9;+qtAiC=snp+,)UY(HA:le?;S@5c$&PA:<s-6(%aoH"Hn/4>j))O!dDM[rbupkTg-1phhYI/J@?&Uj`)G>[UN$-0lB_V;aNYe15e-h#pI@MN:/djn6h$l)<HqL7u<fCbMt"qf,E[Hb0l9MgO0;e4pu$D0h+n@9n:WjZMq)Q.r)ZEh5]lXrq5PLLBV$0g98h_Z90"Qf4>R04S];TcNmaFbVYrZ4a\R@lN:K`4F!T[6rh"tr9E=&RSP;ZRN_R2e#bF]du9n*PNGYMrdg\["463i(JtP6(Tdp7;d?\\\=g`\%::aWBBYBIYnN`rf/Ss&*@*IkqQ]=CI81aHT"QbJYt%E\NVc:eW8RAN64&X8:hCb297eQb/7*bdkR5WTq&u)t(Z;O?UflXe?]D($^E_?Q*DT-'=KIChht0!aAVpd>cMaS>Iu.$s\kKlDq`;D(`aREJ?_e+61)s@E5A'A$2I+\ci$lps'+S5Gj2HsGn8:P8,KeFsmgJI-Z@=m7p,;[Z$>$s]bgnAjE4+VG\9WVp8cV@\X)MtZ1s.hlKXGs:W:h0B[HB?`9[-MmA,?^9lS?!J!ls1i@jV+l/6X:VqC/r`Kfoq9otN029<kdY[(_ap5nOSu/-Cgl;QE^@G&N;C\$_bb%ch(B98A_TE0o`!gYWe)h#1G&\G./`oa`)~>endstream
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1539
+>>
+stream
+GatU2?#S^l'RekGE?Am0*.M?Mm8I)#<fsC7)ebin<>0]fZaDsAHpH=kh_SabGW15-#RS?"F3jeEpY6]bLem*Ho:"n'K!'#:MIKbR'TI\V/cMF#(E`R#9N-E\#2/Tf['L<>dicaZ)9'*adieXH(11eGZ[;*0_u?c[9U!RHaKfLa4?NoJ"1:6L'p:LqI@F&tHGlf#)r1$cahm3"5ub^;M)>Hn`c0HXDO;$A3Pt]G:EOd;3K'@HE4Z7K*]FDh[t[me,B?i47]QL28o@C5L#I<YVuqr,MRmUcYTsLPfd&k82`1;7Q6I-\eC(@e'?_K"d)&4D*rc"Ze@Rm=-Vh^o-[iT/i_M*aaB<"]Y\$@]-_J5DWMO9afg;(8>=D!3U@D!%`c<@??c#02m5#Hf@,bQNMPJ;3#?L>!eucSA'Npa>6Em9gTj0K9DiA.lg$6Er5-Tp\N[%N>>E5o,,oe(n;JhdNXqb;bV)dAVDL6pD1iHVACIcK*_\]tO9?#VMa?:FSe&WGW)Q@IPM/O2be_o;Qe!EjSF'8rg&#OqW]H&B[o=^R+`7lCEj"qbQKZn"AO>?eCc*h3fmp0>X'BG>+To1Er"Z+AB.-FclB"?quX+-rb`AW:/reakK6ehE<]'+HOLk9W6,['+iq"sZ1/bk&NJ"8G>Ip5K@7&hiH<]TFg4&?NL6`W1KUfsf$R\MAC?6=K"k=W*N'.e/,0]Z"l[tY^V0ml)YdRiU&>;FT>j'?lo,T>"2ef)IBAL+Bt^Ki)H.m/.1)Xa/=5G0sGEG`;1$rq>IY=L,DWoA8HF/rRfqE+mHIEY(3<*R53Nl-b+5_genAh\Y=r)%j87#h>[lR=Q&<q<(Uj60EtBl[OEe*0MYMh5IZNfp@PI=^s^KXO095s-ub+kqfCbK3"1Kf1@H9ZaJ#8(E\6m?1tXQ*%/LItdU*>eQ.mAI6cWSHOLHo*Pg9oWfO6=dWeGn&7F[D*He5ba^E[Yr8[<_`3Ul+gR/,*/S6.s!s/@P#h1>X;jO!M^\T,?D*u]#Aa=9r_Z[Z+AKY_*TtceXpk\([6;5:cjfFllllJ\(%:./c5'q$$<D\!_[8_3&_BL&S6U\icX`2M5Pd'oi^qbp3O>0b\_O_[3M$BpNb^u*1IFfad(H3<[aeG@+%d$p$@#\).%_(kblTmj7>*1nP7A)521=I/>Ytj`gV&?]K=h"so::$T[FC3I^lYQ]2^-&%4cr4UKftP&o\BL3fa=M=q7S2%W=oIXB61WbDc!^/(-]I$k,o6NM=sV(M*-'+gV4ah4c,]C@SaQL3B;p9BCA)L;M_[$%F:*bf)hMeAWj`^576-;mnsnffmo7UHe?ca3??F]L=(o@1fhk8)S&!7ip\<r#[::r_k5/%O*:-d$6(Y<]Q->Ugh$ufE@[C!op)!X=HNKcJ8fOFGUmKIa'sWb<'n3Z?*hOoWX=UL.FKmY_T=c4GJhNPVe(jO0<'+.$Gocq_X@Vp3Das;CTO6AcbK+$B"Pqc2mOQ0He5M(XP=0AkEL$6hr!3`YeDqLHM3[SF@Pr@#!a:0#?Z*9_Z~>endstream
 endobj
 xref
-0 19
+0 20
 0000000000 65535 f 
 0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000536 00000 n 
-0000000613 00000 n 
-0000000870 00000 n 
-0000001127 00000 n 
-0000001381 00000 n 
-0000001773 00000 n 
-0000002166 00000 n 
-0000002524 00000 n 
-0000002882 00000 n 
-0000003145 00000 n 
-0000003215 00000 n 
-0000003541 00000 n 
-0000003608 00000 n 
-0000005386 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000338 00000 n 
+0000000446 00000 n 
+0000000651 00000 n 
+0000000728 00000 n 
+0000000985 00000 n 
+0000001242 00000 n 
+0000001496 00000 n 
+0000001888 00000 n 
+0000002280 00000 n 
+0000002637 00000 n 
+0000002994 00000 n 
+0000003258 00000 n 
+0000003328 00000 n 
+0000003654 00000 n 
+0000003721 00000 n 
+0000005569 00000 n 
 trailer
 <<
 /ID 
-[<b3ccfa127258bc664e841340738d27dd><b3ccfa127258bc664e841340738d27dd>]
+[<01fa232efc2f1def4a8d999383db63f7><01fa232efc2f1def4a8d999383db63f7>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 15 0 R
-/Root 14 0 R
-/Size 19
+/Info 16 0 R
+/Root 15 0 R
+/Size 20
 >>
 startxref
-6935
+7200
 %%EOF
