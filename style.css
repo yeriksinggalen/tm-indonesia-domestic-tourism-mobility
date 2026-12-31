@@ -58,3 +58,6 @@
 .province-link{border:0;background:none;color:var(--teal);text-decoration:underline;cursor:pointer;font-weight:700;padding:0;text-align:left}
 @media(max-width:850px){.chart-grid{grid-template-columns:1fr}.chart-card{padding:14px}}
 @media(max-width:480px){.chart-card{padding:10px}.growth-parts{grid-template-columns:1fr}.growth-part{grid-template-columns:1fr auto;align-items:center}.growth-part small{grid-column:1/-1}.chart-control label,.table-control label{min-width:100%}.chart-action{width:100%}.national-segment{font-size:.65rem}.rank-row{grid-template-columns:minmax(94px,1.1fr) minmax(50px,.8fr) minmax(65px,auto);gap:4px}.rank-name{font-size:.7rem}.rank-value{font-size:.65rem}}
+
+/* Expanded appendix pagination remains legible on mobile. */
+.preview-pages{flex-wrap:wrap;justify-content:flex-start;max-width:100%}.preview-footer{flex-wrap:wrap;gap:10px}.preview-page{min-width:32px;min-height:32px}
