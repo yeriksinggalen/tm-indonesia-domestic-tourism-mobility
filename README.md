@@ -5,3 +5,5 @@ This companion contains derived, rounded indicators and selected destination sha
 - Native VOSviewer network, overlay, and density PNG exports, 41 purposively selected scholarly articles, 60 terms, 6 clusters, 314 links. These are original analysis exports; the corpus itself is not republished.
 - Original Draw.io methodology image and independent derived summary PDF. An AI-generated editorial hero illustration is clearly labeled and website-only, not scientific evidence or journal artwork.
 - Interactive map: 38 verified province area representative points, year and indicator selection, annual comparison, pan/zoom/focus/reset, optional labels and schematic connections. Natural Earth national outlines, no source BIG polygon redistribution; rounded points do not locate tourists.
+
+Inline document previews use actual pre-rendered pages from the two public PDFs rather than browser-dependent embedded PDF viewers. Page navigation and full-resolution page links are available alongside original PDF opening and downloading.
